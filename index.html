@@ -116,8 +116,10 @@
               <h1 class="hero-intro-title">HEY, I'M ALEX,</h1>
               <p class="hero-intro-line">I am a <span id="hero-rotating" class="hero-rotating"></span></p>
               <p class="hero-intro-tagline">AI, Robotics and Systems Engineer — building autonomous, real-world systems</p>
-              <p class="hero-intro-offer">I help robotics teams get from simulation to a working robot on site: ROS 2, Isaac Sim, deployment.</p>
-              <p class="hero-intro-offer hero-intro-available">Available for consulting, prototyping and production builds</p>
+              <div class="hero-intro-offers">
+                <p class="hero-intro-offer">I help robotics teams get from simulation to a working robot on site: ROS 2, Isaac Sim, deployment.</p>
+                <p class="hero-intro-offer hero-intro-available">Available for consulting, prototyping and production builds</p>
+              </div>
               <div class="hero-actions">
                 <a class="hero-btn" href="https://www.linkedin.com/in/alexandros-nicolaou31/" target="_blank" rel="noopener">
                   <i class="fa fa-linkedin"></i>
@@ -166,36 +168,48 @@
                   <p>Three ways to work with me, from a first opinion to a robot running at your customer's site.</p>
                 </div>
               </div>
-              <div class="services-grid animate-box" data-animate-effect="fadeInLeft">
-                <div class="service-card">
-                  <h3>Consulting</h3>
-                  <p class="service-when">You have a robot idea or a stack that misbehaves.</p>
-                  <ul>
-                    <li>Feasibility study and risk list</li>
-                    <li>ROS 2 architecture review</li>
-                    <li>Simulation and sim-to-real strategy</li>
-                  </ul>
-                  <p class="service-get">You get a written report with a recommended design, parts list and roadmap.</p>
+              <div class="skills-domain-grid services-grid animate-box" data-animate-effect="fadeInLeft">
+                <div class="domain-card service-card" role="button" tabindex="0" data-service-title="Consulting">
+                  <div class="domain-card-header">
+                    <h4 class="domain-card-title">Consulting</h4>
+                  </div>
+                  <div class="service-details" hidden>
+                    <p><em>You have a robot idea or a stack that misbehaves.</em></p>
+                    <ul>
+                      <li>Feasibility study and risk list</li>
+                      <li>ROS 2 architecture review</li>
+                      <li>Simulation and sim-to-real strategy</li>
+                    </ul>
+                    <p><strong>You get a written report with a recommended design, parts list and roadmap.</strong></p>
+                  </div>
                 </div>
-                <div class="service-card">
-                  <h3>Prototyping</h3>
-                  <p class="service-when">You need to see it work before you commit.</p>
-                  <ul>
-                    <li>Robot cell or mobile robot in Isaac Sim, MuJoCo or Gazebo</li>
-                    <li>Navigation, manipulation and perception demos</li>
-                    <li>AI agents for robot diagnostics</li>
-                  </ul>
-                  <p class="service-get">You get a working demo, the code and a video you can show.</p>
+                <div class="domain-card service-card" role="button" tabindex="0" data-service-title="Prototyping">
+                  <div class="domain-card-header">
+                    <h4 class="domain-card-title">Prototyping</h4>
+                  </div>
+                  <div class="service-details" hidden>
+                    <p><em>You need to see it work before you commit.</em></p>
+                    <ul>
+                      <li>Robot cell or mobile robot in Isaac Sim, MuJoCo or Gazebo</li>
+                      <li>Navigation, manipulation and perception demos</li>
+                      <li>AI agents for robot diagnostics</li>
+                    </ul>
+                    <p><strong>You get a working demo, the code and a video you can show.</strong></p>
+                  </div>
                 </div>
-                <div class="service-card">
-                  <h3>Production builds</h3>
-                  <p class="service-when">You need the robot to work at the customer's site.</p>
-                  <ul>
-                    <li>Navigation and manipulation stacks in ROS 2</li>
-                    <li>On-site deployment and bring-up</li>
-                    <li>Diagnostics, logging and CI test environments</li>
-                  </ul>
-                  <p class="service-get">You get software that runs unattended, and the tools to debug it remotely.</p>
+                <div class="domain-card service-card" role="button" tabindex="0" data-service-title="Production builds">
+                  <div class="domain-card-header">
+                    <h4 class="domain-card-title">Production builds</h4>
+                  </div>
+                  <div class="service-details" hidden>
+                    <p><em>You need the robot to work at the customer's site.</em></p>
+                    <ul>
+                      <li>Navigation and manipulation stacks in ROS 2</li>
+                      <li>On-site deployment and bring-up</li>
+                      <li>Diagnostics, logging and CI test environments</li>
+                    </ul>
+                    <p><strong>You get software that runs unattended, and the tools to debug it remotely.</strong></p>
+                  </div>
                 </div>
               </div>
               <div class="services-cta animate-box" data-animate-effect="fadeInLeft">

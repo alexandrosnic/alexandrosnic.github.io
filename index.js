@@ -769,6 +769,23 @@ function closeSkillOverlay() {
     });
   }
 })();
+// Service cards: show their details in the skill overlay
+(function initServiceCards() {
+  document.querySelectorAll('.service-card').forEach(card => {
+    const open = () => {
+      const overlay = document.getElementById('skill-overlay');
+      const body = document.getElementById('skill-overlay-body');
+      const details = card.querySelector('.service-details');
+      if (!overlay || !body || !details) return;
+      overlay.querySelector('.skills-overlay-content').classList.add('compact-skill-popup');
+      body.innerHTML = `<h1 class="project-title">${card.dataset.serviceTitle}</h1><div class="project-description">${details.innerHTML}</div>`;
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden', 'false');
+    };
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+})();
 // CV overlay controls
 function openCvOverlay() {
   const overlay = document.getElementById('cv-overlay');

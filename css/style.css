@@ -2636,39 +2636,28 @@ hr {
 	letter-spacing: 0.5px;
 }
 
+.hero-intro-offers { margin-top: 12px; text-align: left; }
 .hero-intro-offer {
-	margin: 10px auto 0 auto;
-	max-width: 760px;
-	font-size: clamp(13px, 2.2vw, 18px);
+	margin: 0;
+	font-size: clamp(11px, 1.5vw, 14px);
+	opacity: 0.9;
 	font-family: "Share Tech Mono", monospace;
 	letter-spacing: 0.5px;
 }
-.hero-intro-available { margin-top: 4px; color: #f9bf3f !important; font-weight: 600; }
+.hero-intro-available { margin-top: 2px; color: #f9bf3f !important; font-weight: 600; }
 
-/* Services section */
-.services-grid {
-	display: grid;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-	gap: 16px;
+/* Services section: cards open their details in the skill overlay */
+.services-grid { margin-bottom: 0; }
+.service-card { cursor: pointer; }
+.colorlib-services .domain-card {
+	background: linear-gradient(135deg, rgba(255, 221, 153, 0.98), rgba(249, 191, 63, 0.96));
+	border: 1px solid rgba(249, 191, 63, 0.45);
 }
-@media screen and (max-width: 992px) { .services-grid { grid-template-columns: 1fr; } }
-.service-card {
-	border-radius: 12px;
-	padding: 18px;
-	background: linear-gradient(135deg, rgb(255, 221, 153), rgb(249, 191, 63));
-	color: #111111;
-	box-shadow: 0 10px 24px rgba(0,0,0,0.25);
-}
-.service-card h3 { margin: 0 0 6px 0; font-size: 20px; font-weight: 700; }
-.service-card p, .service-card li { font-size: 14px; }
-#colorlib-main .service-card h3,
-#colorlib-main .service-card p,
-#colorlib-main .service-card li { color: #111111 !important; text-shadow: none; }
-.service-card ul { padding-left: 18px; margin: 8px 0 10px 0; }
-.service-card .service-when { font-style: italic; margin: 0; }
-.service-card .service-get { font-weight: 600; margin: 0; }
+.colorlib-services .domain-card-header { background: rgba(255, 255, 255, 0.35); }
+.colorlib-services .domain-card-title { color: #111111 !important; }
 .services-cta { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .services-cta-note { font-size: 14px; }
+.skills-overlay-content.compact-skill-popup #skill-overlay-body .project-description li { color: #3a2700; }
 
 /* Hero actions (buttons under tagline) */
 .hero-actions, .contact-actions {
