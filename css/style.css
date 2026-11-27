@@ -2639,7 +2639,7 @@ hr {
 .hero-intro-offers { margin-top: 12px; text-align: left; }
 .hero-intro-offer {
 	margin: 0;
-	font-size: clamp(11px, 1.5vw, 14px);
+	font-size: clamp(10px, 1.2vw, 12px);
 	opacity: 0.9;
 	font-family: "Share Tech Mono", monospace;
 	letter-spacing: 0.5px;
