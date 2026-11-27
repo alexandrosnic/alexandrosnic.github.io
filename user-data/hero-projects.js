@@ -1,8 +1,8 @@
 export const heroProjects = [
   {
     key: "conbotics",
-    title: "Full-stack autonomous navigation & robotic deployment",
-    subtitle: "From developing the Navigation Stack solo to proving it on construction sites in Singapore.",
+    title: "Construction robot navigation stack that helped secure a €1M+ investor",
+    subtitle: "Built solo as employee #1, then proven on a live construction site in Singapore.",
     narrative:
       "As employee #1 at Conbotics, I built the complete autonomous navigation stack for a construction painting robot from scratch: SLAM, sensor fusion, path planning and YOLO-based detection. I then led a two-month international deployment in Singapore, moving from developer to field engineer and fixing Sim2Real discrepancies on-site in dusty, constantly changing conditions. The deployment helped secure a €1M+ lead investor conversion and was demonstrated to the Minister of Innovation and to CEOs of multi-billion dollar companies.",
     techStack: ["Navigation Stack", "SLAM", "Sensor Fusion", "On-Site Deployment", "YOLO", "ROS"],
@@ -11,8 +11,8 @@ export const heroProjects = [
   },
   {
     key: "real-to-sim",
-    title: "Real-to-sim: replaying recorded human tasks on a robot arm",
-    subtitle: "Can a robot do what the worker did? Every recorded grasp gets a usable / not-usable verdict.",
+    title: "A usable / not-usable verdict on whether a robot can repeat a recorded human task",
+    subtitle: "Recorded grasps replayed on a simulated robot arm and checked one by one, before any hardware is involved.",
     narrative:
       "Starting from egocentric recordings of people at work, visual SLAM recovers the room and where the worker stood, and each grasp becomes a grasp and release pose. A simulated Franka Panda is placed at the worker's stance in a model of the recorded room and replays every grasp through ROS 2, MoveIt 2 and ros2_control on MuJoCo: approach, grasp, lift, carry, place and release. A strict verdict (pose within 2 cm and 10°, no collisions, box not dropped) marks each grasp usable or names the failure; 32 of 44 recorded grasps came out usable.",
     techStack: ["MuJoCo", "ROS 2", "MoveIt 2", "ros2_control", "Egocentric SLAM", "Real-to-Sim"],
@@ -21,8 +21,8 @@ export const heroProjects = [
   },
   {
     key: "robotic-seeding",
-    title: "Robotic arm seeding cell for a vertical farm (NVIDIA Isaac Sim)",
-    subtitle: "Designing a robot cell that seeds grow trays, from site visit to simulated cycle in days.",
+    title: "A vertical farm's seeding line automated in simulation, from site visit to full cycle in days",
+    subtitle: "Two robot cell concepts designed and run in NVIDIA Isaac Sim before any hardware is bought.",
     narrative:
       "After visiting a vertical farm's seeding line, I designed the robotic cell that automates it in NVIDIA Isaac Sim, as a scripted USD stage built from Python. A UR5e dips a 171-hole vacuum plate into the seed bin and releases the seeds over the foam substrate in the tray; in the two-arm concept a second arm adds the transparent and blackout covers by suction and sets the tray on a roller conveyor, about 64 s per tray. A second, human-robot concept has a worker load each tray into a locating nest, an overhead camera measure its position, and a single arm seed it.",
     techStack: ["NVIDIA Isaac Sim", "USD", "UR5e", "Vacuum Gripping", "Cell Design", "Python"],
@@ -31,8 +31,8 @@ export const heroProjects = [
   },
   {
     key: "llm-agents",
-    title: "LLM-powered AI Agents for Robotic systems",
-    subtitle: "Troubleshooting agents that understand the robot and ground every answer in verified documentation.",
+    title: "Robot troubleshooting that works offline, on the robot itself",
+    subtitle: "An AI agent on an NVIDIA Jetson that maps symptoms to causes from manuals, support chats and source code.",
     narrative:
       "A production RAG agent stack running fully on an NVIDIA Jetson onboard the robot, so troubleshooting works offline and data never leaves the machine. It combines local LLM inference (Ollama, Qwen2.5) with hybrid BM25 + vector search over manuals, customer chat history and the robot's own source code, mapping physical symptoms to likely software or hardware causes. Confidence scores, clarification questions and an operator feedback loop keep answers grounded instead of hallucinated.",
     techStack: ["NVIDIA Jetson", "Ollama", "Hybrid RAG", "ChromaDB", "Agent Orchestration", "Streamlit"],
@@ -41,8 +41,8 @@ export const heroProjects = [
   },
   {
     key: "bosch",
-    title: "Optimization of Bosch autonomous cars' sensors-processors data throughput/latency",
-    subtitle: "Squeezing microsecond latency out of a production-grade autonomous vehicle system.",
+    title: "10% more sensor-data throughput on Bosch's autonomous driving stack",
+    subtitle: "Found below the middleware, in the Linux kernel network stack, along with a kernel bug and a proposed fix.",
     narrative:
       "On Bosch's autonomous driving stack I increased sensor-data throughput by 10% on an already highly optimized system, using C++, CUDA and shared-memory transport. Getting there meant going below the middleware into the Linux kernel network stack, with Wireshark and eBPF to find bottlenecks at microsecond level. Along the way I identified a bug in the Linux kernel's RDMA (SMC-R) module and proposed a fix.",
     techStack: ["C++", "CUDA", "Linux Kernel", "RDMA", "eBPF", "Wireshark"],
@@ -51,8 +51,8 @@ export const heroProjects = [
   },
   {
     key: "ur3e",
-    title: "Robot arm manipulation via unified ROS2 framework",
-    subtitle: "Architecting a user-friendly ROS2 hub to unify Computer Vision, NLP, and Motion Control teams.",
+    title: "A ROS 2 framework that lets non-roboticists run a real robot arm, now used by Airbus subsidiaries",
+    subtitle: "One simple API over speech, vision and MoveIt 2 motion planning for a voice-controlled UR3e.",
     narrative:
       "For a voice-controlled industrial manipulator (UR3e, COCOBOTs project), I architected the Dockerized ROS2 framework that ties together NLP and computer-vision modules built by partner teams with MoveIt2 motion planning. The key was hiding that complexity behind a simple API, so non-roboticists could run pick-and-place tasks on real hardware. A Webots digital twin kept simulation and the physical robot interchangeable, and the framework is now used by Airbus subsidiaries.",
     techStack: ["ROS2", "MoveIt2", "System Architecture", "Docker", "Sim-to-Real"],
@@ -61,8 +61,8 @@ export const heroProjects = [
   },
   {
     key: "autosim",
-    title: "Autosim: text-to-simulation with LLM agents",
-    subtitle: "From one sentence to a Gazebo or Isaac Sim world, a robot and a ROS 2 controller.",
+    title: "Autosim: from one sentence to a runnable robot simulation",
+    subtitle: "LLM agents generate the Gazebo or Isaac Sim world, the robot and its ROS 2 controller, checked before launch.",
     narrative:
       "Autosim turns a natural-language task, such as \"a mobile robot navigating to a green box avoiding a red cylinder\", into a working simulation. An LLM parses the prompt into a typed scene specification with explicit success criteria; a scene agent generates the Gazebo world, URDF and launch file (or an Isaac Sim script), and a control agent writes the ROS 2 controller. A verification step checks the XML and compiles every generated script before anything launches.",
     techStack: ["LLM Agents", "ROS 2", "Gazebo", "Isaac Sim", "URDF", "Docker"],

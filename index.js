@@ -32,6 +32,7 @@ const { medium } = URLs;
 
 function populateBio(items, id) {
   const bioTag = document.getElementById(id);
+  bioTag.innerHTML = '';
   items.forEach((bioItem) => {
     const p = getElement("p", null);
     p.innerHTML = bioItem;
